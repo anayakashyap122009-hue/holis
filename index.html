@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Holi My Life</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+font-family:'Segoe UI',sans-serif;
+
+background: linear-gradient(135deg,#ff0080,#ff8c00,#40e0d0,#8a2be2);
+background-size:400% 400%;
+animation:bgMove 10s infinite alternate;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+100%{background-position:100% 50%;}
+}
+
+.container{
+z-index:10;
+padding:30px;
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(15px);
+border-radius:25px;
+box-shadow:0 0 40px rgba(255,255,255,0.4);
+}
+
+h1{
+color:white;
+font-size:3rem;
+text-shadow:0 0 20px #fff;
+animation:pulse 2s infinite;
+}
+
+p{
+color:white;
+font-size:1.5rem;
+font-weight:bold;
+line-height:1.6;
+}
+
+.pichkari{
+position:absolute;
+bottom:20px;
+left:50%;
+transform:translateX(-50%);
+font-size:60px;
+z-index:5;
+}
+
+.heart-splash{
+position:absolute;
+bottom:80px;
+left:50%;
+transform:translateX(-50%);
+width:120px;
+height:120px;
+background:#ff4d6d;
+clip-path:path('M50 15 C20 -10 -10 30 50 90 C110 30 80 -10 50 15');
+opacity:0;
+filter:drop-shadow(0 0 20px white);
+animation:splashUp 2.5s infinite ease-out;
+}
+
+.s2{background:#ff70a6;animation-delay:0.4s;}
+.s3{background:#ffd670;animation-delay:0.8s;}
+.s4{background:#40e0d0;animation-delay:1.2s;}
+.s5{background:#8a2be2;animation-delay:1.6s;}
+
+@keyframes splashUp{
+0%{
+transform:translateX(-50%) translateY(0) scale(0.2) rotate(0deg);
+opacity:1;
+}
+40%{
+transform:translateX(-50%) translateY(-200px) scale(3) rotate(20deg);
+opacity:0.9;
+}
+70%{
+transform:translateX(-50%) translateY(-350px) scale(5) rotate(-20deg);
+opacity:0.6;
+}
+100%{
+transform:translateX(-50%) translateY(-500px) scale(7);
+opacity:0;
+}
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.05);}
+100%{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Happyyy holiii meee dearrr jaannn 🌈💖</h1>
+<p>
+holii aapkee saathhh 🤍 <br>
+i wishh maii merii aakhri holiii tkk safarr aapke saathh nibhaauu 💞 <br>
+I loveeee youuu sooo muchhh betuuu 😭💓
+</p>
+</div>
+
+<div class="pichkari">🔫</div>
+
+<div class="heart-splash s1"></div>
+<div class="heart-splash s2"></div>
+<div class="heart-splash s3"></div>
+<div class="heart-splash s4"></div>
+<div class="heart-splash s5"></div>
+
+</body>
+</html>
